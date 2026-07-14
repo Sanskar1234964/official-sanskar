@@ -138,6 +138,7 @@ font-size:25px;
 text-shadow:0px 0px 20px yellow;">
 I Love Coding 🔥
 </p>
+
   <p style="color:lime;
 font-size:18px;
 font-style:italic;">
@@ -167,6 +168,65 @@ I am Learning HTML & CSS.
 <br>
 🎮 Games (Coming Soon)
 </p>
+  < style="
+background:#111;
+max-width:340px;
+margin:40px auto;
+padding:25px;
+border-radius:25px;
+box-shadow:0 0 30px cyan;">
+  <h2 id="calculator" style="color:cyan;">🧮 My Calculator</h2>
+<input
+id="display"
+type="text"
+readonly
+style="
+width:90%;
+height:70px;
+font-size:32px;
+text-align:right;
+background:black;
+color:cyan;
+border:none;
+border-radius:15px;
+padding:10px;
+box-shadow:0 0 20px cyan;
+margin-bottom:20px;">
+  <div style="margin-top:15px;">
+
+<button onclick="addValue('7')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">7</button>
+<button onclick="addValue('8')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">8</button>
+<button onclick="addValue('9')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">9</button>
+br><br>
+
+<button onclick="addValue('4')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">4</button>
+<button onclick="addValue('5')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">5</button>
+<button onclick="addValue('6')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">6</button>
+
+<br><br>
+
+<button onclick="addValue('1')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">1</button>
+<button onclick="addValue('2')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">2</button>
+<button onclick="addValue('3')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">3</button>
+
+<br><br>
+
+<button onclick="addValue('0')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">0</button>
+<button onclick="addValue('+')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">+</button>
+<button onclick="addValue('-')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">-</button>
+
+<br><br>
+
+<button onclick="addValue('*')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">×</button>
+<button onclick="addValue('/')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">÷</button>
+
+<br><br>
+
+<button onclick="calculate()" style="width:140px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:lime;color:black;font-weight:bold;box-shadow:0 0 15px lime;">=</button>
+
+<button onclick="clearDisplay()" style="width:140px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:red;color:white;font-weight:bold;box-shadow:0 0 15px red;">C</button>
+
+  </div>
 <h2 style="color:yellow;">My Skills</h2>
 
 <p>💻 HTML</p>
@@ -194,5 +254,19 @@ text-shadow:0px 0px 10px cyan;">
 Made by Sanskar 👨‍💻
 </p>
 </div>
+  <script>
+
+function addValue(value){
+document.getElementById("display").value += value;
+}
+function calculate(){
+document.getElementById("display").value =
+eval(document.getElementById("display").value);
+}
+
+function clearDisplay(){
+document.getElementById("display").value = "";
+    }
+  </script>
 </body>
 </html>
