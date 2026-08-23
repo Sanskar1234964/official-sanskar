@@ -1,272 +1,614 @@
 <!DOCTYPE html>
-<html>
-  
+<html lang="en">
+
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Official Sanskar | Web Developer</title>
+
+<link rel="icon" href="logo.png" type="image/png">
+
 <style>
 
+*{
+    box-sizing:border-box;
+}
 
-.bigtext{
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    background:linear-gradient(to right,black,purple);
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#111;
+    padding:18px 10px;
+    border-bottom:2px solid cyan;
+    box-shadow:0 0 20px cyan;
+}
+
+.navbar a{
+    display:inline-block;
+    color:white;
+    text-decoration:none;
+    margin:7px 10px;
+    padding:8px 12px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    background:cyan;
+    color:black;
+    box-shadow:0 0 15px cyan;
+    transform:scale(1.05);
+}
+
+/* HERO */
+
+.hero{
+    width:90%;
+    max-width:900px;
+    margin:35px auto;
+    padding:55px 25px;
+    border-radius:30px;
+    border:2px solid cyan;
+    background:rgba(15,23,42,0.9);
+    box-shadow:0 0 30px cyan;
+}
+
+.logo{
+    width:180px;
+    max-width:70%;
+    border-radius:20px;
+    margin:10px auto 25px;
+    display:block;
+}
+
+.hero-title{
     font-size:60px;
-    color:cyan;
-    text-shadow:0px 0px 15px cyan;
+    margin:10px 0;
+    color:white;
+    text-shadow:0 0 15px cyan,0 0 30px cyan;
     animation:glow 2s infinite;
 }
 
-button:hover{
-    background:cyan;
-    color:black;
-    transform:scale(1.1);
+.hero-subtitle{
+    font-size:40px;
+    color:cyan;
+    text-shadow:0 0 20px white;
 }
 
-button:active{
-    transform:scale(0.9);
+.hero-text{
+    font-size:25px;
+    line-height:1.6;
 }
+
+.football{
+    font-size:55px;
+    color:cyan;
+    text-shadow:0 0 20px cyan;
+}
+
+.main-button{
+    background:red;
+    color:white;
+    font-size:20px;
+    padding:18px 30px;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 0 30px cyan;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.main-button:hover{
+    background:cyan;
+    color:black;
+    transform:scale(1.08);
+}
+
+/* SECTIONS */
+
+.section{
+    width:90%;
+    max-width:800px;
+    margin:40px auto;
+    padding:30px 20px;
+    border-radius:25px;
+    background:rgba(15,23,42,0.9);
+    border:2px solid cyan;
+    box-shadow:0 0 20px cyan;
+}
+
+.section h2{
+    font-size:38px;
+    margin-top:5px;
+}
+
+.section p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* SKILLS */
+
+.skills-list{
+    text-align:left;
+    max-width:500px;
+    margin:auto;
+    font-size:21px;
+    line-height:2;
+}
+
+/* GOALS */
+
+.goals-list{
+    text-align:left;
+    max-width:550px;
+    margin:auto;
+    font-size:21px;
+    line-height:2;
+}
+
+/* CALCULATOR */
+
+.calculator{
+    width:90%;
+    max-width:370px;
+    margin:40px auto;
+    padding:25px 15px;
+    border-radius:25px;
+    background:#111;
+    box-shadow:0 0 30px cyan;
+}
+
+#display{
+    width:100%;
+    height:70px;
+    box-sizing:border-box;
+    font-size:30px;
+    text-align:right;
+    background:black;
+    color:cyan;
+    border:none;
+    border-radius:15px;
+    padding:10px;
+    margin-bottom:15px;
+    box-shadow:0 0 20px cyan;
+}
+
+.calc-button{
+    width:65px;
+    height:65px;
+    margin:5px;
+    font-size:23px;
+    border:none;
+    border-radius:18px;
+    background:#1e293b;
+    color:cyan;
+    box-shadow:0 0 12px cyan;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.calc-button:hover{
+    transform:scale(1.08);
+}
+
+.operator{
+    background:#2563eb;
+    color:white;
+}
+
+.equal{
+    width:140px;
+    background:lime;
+    color:black;
+    font-weight:bold;
+    box-shadow:0 0 15px lime;
+}
+
+.back{
+    background:#ff9800;
+    color:white;
+    box-shadow:0 0 15px #ff9800;
+}
+
+.decimal{
+    background:#7c3aed;
+    color:white;
+    box-shadow:0 0 15px #7c3aed;
+}
+
+.clear{
+    width:140px;
+    background:red;
+    color:white;
+    font-weight:bold;
+    box-shadow:0 0 15px red;
+}
+
+/* CONTACT */
+
+.instagram{
+    color:cyan;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.instagram:hover{
+    text-shadow:0 0 15px cyan;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:50px;
+    padding:30px 15px;
+    background:#111;
+    border-top:2px solid cyan;
+}
+
+.made{
+    color:pink;
+    font-size:28px;
+    text-shadow:0 0 10px cyan;
+}
+
+/* ANIMATION */
 
 @keyframes glow{
 
 0%{
-    text-shadow:0px 0px 10px red;
+    text-shadow:0 0 10px red;
 }
 
 50%{
-    text-shadow:0px 0px 30px cyan;
+    text-shadow:0 0 30px cyan;
 }
 
 100%{
-    text-shadow:0px 0px 10px red;
+    text-shadow:0 0 10px red;
 }
+
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .hero{
+        padding:40px 15px;
+    }
+
+    .hero-title{
+        font-size:42px;
+    }
+
+    .hero-subtitle{
+        font-size:28px;
+    }
+
+    .hero-text{
+        font-size:20px;
+    }
+
+    .football{
+        font-size:40px;
+    }
+
+    .section h2{
+        font-size:30px;
+    }
+
+    .navbar a{
+        margin:4px;
+        padding:7px 8px;
+        font-size:14px;
+    }
+
+    .calc-button{
+        width:60px;
+        height:60px;
+        margin:4px;
+    }
 
 }
 
 </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<a href="#home">🏠 Home</a>
+<a href="#about">👨 About</a>
+<a href="#projects">🚀 Projects</a>
+<a href="#calculator">🧮 Calculator</a>
+<a href="#skills">💻 Skills</a>
+<a href="#goals">🎯 Goals</a>
+<a href="#contact">📞 Contact</a>
+
+</nav>
 
 
-<title>Official Sanskar | Web Developer</title>
-  <link rel="icon" href="logo.png" type="image/png">
- </head>
- 
- <body style="background:linear-gradient(to right, black, purple);
-color:white;
-text-align:center;
-font-family:Arial;
-overflow-x:hidden;">
+<!-- HERO -->
 
-<div style="background:#111; padding:20px; border-radius:20px; box-shadow:0px 0px 20px cyan;">
-<div style="text-align:center;">
-<a href="#" style="color:red; margin:20px; text-shadow:0px 0px 10px red;">
-Home
-</a>
-<div style="text-align:center;">
-<a href="#about" style="color:red; margin:20px;
-  text-shadow:0px 0px 10px red;">
-About</a>
-  <a href="#projects" style="color:red; margin:20px;
-text-shadow:0px 0px 10px red;">
-Projects
-  </a>
-<div style="text-align:center;">
-<h2 id="contact" style="color:orange;">Contact Me</h2>
-<p style="color:white; font-size:20px;">
-📷 Instagram:
-<a href="https://instagram.com/_sanskar_098" target="_blank">
-_sanskar_098
-</a>
-</p>
-<p style="color:white;
-font-size:22px;">
-Welcome to my football and coding website ⚽💻
-</p>
-<div style="background:rgba(15,23,42,0.9);
-padding:70px;
-margin:30px auto;
-max-width:900px;
-border-radius:30px;
-border:2px solid cyan;
-box-shadow:0px 0px 30px cyan;">
- <img src="logo.png" alt="Official Sanskar Logo"
-width="180"
-style="display:block;
-margin:20px auto;
-border-radius:20px;"> 
-<h1 style="font-size:56px;
-text-shadow:0px 0px 25px cyan;
-animation: glow 2s infinite;">
-🔥 Official Website of Sanskar 🔥
-</h1>
-<h1 style="font-size:40px;
-color:cyan;
-text-shadow:0px 0px 20px white;
-margin-bottom:5px;">
-Welcome To My Website
+<section id="home" class="hero">
+
+<img src="logo.png" alt="Official Sanskar Logo" class="logo">
+
+<h1 class="hero-title">
+🌐 Official Sanskar
 </h1>
 
+<h2 class="hero-subtitle">
+Web Developer • Creator • Learner 🚀
+</h2>
 
-
-
-<p style="font-size:30px;
-color:lime;
-text-shadow:0px 0px 20px white;">
-Future Full Stack Web Developer 🚀
+<p class="hero-text">
+💡 Dream Big • Code Daily • Never Give Up
 </p>
-<h2 class="bigtext">
+
+<h2 class="football">
 ⚽ Football Lover ⚽
 </h2>
-<a href="https://www.google.com">
 
-<button onclick="alert('Welcome Sanskar 🔥')" style="background:red;
-color:white;
-font-size:20px;
-padding:20px 40px;
-border:none;
-border-radius:15px;
-box-shadow:0px 0px 30px cyan;
-transition:0.5s;">
-
+<button class="main-button"
+onclick="alert('Welcome Sanskar 🔥')">
 Explore My Website 🚀
-
 </button>
 
-</a>
-<p style="color:cyan;
-font-size:22px;
-margin-top:25px;
-text-shadow:0px 0px 10px cyan;">
+<p class="hero-text">
 💡 Dream Big • Code Daily • Never Give Up 🚀
 </p>
-<p style="color:white;
-font-size:25px;
-text-shadow:0px 0px 20px yellow;">
+
+<p style="font-size:25px;">
 I Love Coding 🔥
 </p>
 
-  <p style="color:lime;
-font-size:18px;
-font-style:italic;">
+<p style="color:lime;font-style:italic;">
 Building my future, one line of code at a time. 💻✨
-  </p>
-<h2 id="about" style="color:cyan;">About Me</h2>
-
-<p style="font-size:20px; color:white;">
-👋 Hi, I'm Sanskar.
-<br><br>
-I am a Class 9 Student.
-<br>
-I Love Coding 💻
-<br>
-I Love Football ⚽
-<br>
-I am Learning HTML & CSS.
 </p>
-  <h2 id="projects" style="color:orange;">My Projects 🚀</h2>
 
-<p style="font-size:20px; color:white;">
-🌐 Official Sanskar Website
-<br>
-🕒 Live Clock (Coming Soon)
-<br>
-🧮 Calculator (Coming Soon)
-<br>
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="section">
+
+<h2 style="color:cyan;">
+👨 About Me
+</h2>
+
+<p>
+👋 Hi, I'm <b>Sanskar</b>.<br>
+📚 I am a Class 9 Student.<br>
+💻 I Love Coding.<br>
+⚽ I Love Football.<br>
+🌐 I am Learning HTML & CSS.
+</p>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects" class="section">
+
+<h2 style="color:orange;">
+My Projects 🚀
+</h2>
+
+<p>
+🌐 Official Sanskar Website<br>
+🕒 Live Clock (Coming Soon)<br>
+🧮 Calculator<br>
 🎮 Games (Coming Soon)
 </p>
-  < style="
-background:#111;
-max-width:340px;
-margin:40px auto;
-padding:25px;
-border-radius:25px;
-box-shadow:0 0 30px cyan;">
-  <h2 id="calculator" style="color:cyan;">🧮 My Calculator</h2>
-<input
-id="display"
-type="text"
-readonly
-style="
-width:90%;
-height:70px;
-font-size:32px;
-text-align:right;
-background:black;
-color:cyan;
-border:none;
-border-radius:15px;
-padding:10px;
-box-shadow:0 0 20px cyan;
-margin-bottom:20px;">
-  <div style="margin-top:15px;">
 
-<button onclick="addValue('7')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">7</button>
-<button onclick="addValue('8')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">8</button>
-<button onclick="addValue('9')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">9</button>
-br><br>
+</section>
 
-<button onclick="addValue('4')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">4</button>
-<button onclick="addValue('5')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">5</button>
-<button onclick="addValue('6')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">6</button>
 
-<br><br>
+<!-- CALCULATOR -->
 
-<button onclick="addValue('1')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">1</button>
-<button onclick="addValue('2')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">2</button>
-<button onclick="addValue('3')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">3</button>
+<section id="calculator" class="calculator">
 
-<br><br>
+<h2 style="color:cyan;">
+🧮 My Calculator
+</h2>
 
-<button onclick="addValue('0')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#1e293b;color:cyan;box-shadow:0 0 12px cyan;">0</button>
-<button onclick="addValue('+')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">+</button>
-<button onclick="addValue('-')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">-</button>
+<input id="display" type="text" readonly>
 
-<br><br>
 
-<button onclick="addValue('*')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">×</button>
-<button onclick="addValue('/')" style="width:65px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:#2563eb;color:white;box-shadow:0 0 12px #2563eb;">÷</button>
+<div>
 
-<br><br>
+<button class="calc-button" onclick="addValue('7')">7</button>
+<button class="calc-button" onclick="addValue('8')">8</button>
+<button class="calc-button" onclick="addValue('9')">9</button>
 
-<button onclick="calculate()" style="width:140px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:lime;color:black;font-weight:bold;box-shadow:0 0 15px lime;">=</button>
+<br>
 
-<button onclick="clearDisplay()" style="width:140px;height:65px;margin:6px;font-size:24px;border:none;border-radius:18px;background:red;color:white;font-weight:bold;box-shadow:0 0 15px red;">C</button>
+<button class="calc-button" onclick="addValue('4')">4</button>
+<button class="calc-button" onclick="addValue('5')">5</button>
+<button class="calc-button" onclick="addValue('6')">6</button>
 
-  </div>
-<h2 style="color:yellow;">My Skills</h2>
+<br>
 
-<p>💻 HTML</p>
-<p>🎨 CSS</p>
-<p>⚽ Football</p>
-<p>🚀 Learning JavaScript</p>
-<hr>
-<h2 style="color:lime;">My Goals 🎯</h2>
+<button class="calc-button" onclick="addValue('1')">1</button>
+<button class="calc-button" onclick="addValue('2')">2</button>
+<button class="calc-button" onclick="addValue('3')">3</button>
 
-<ul style="font-size:20px; color:white;">
+<br>
+
+<button class="calc-button" onclick="addValue('0')">0</button>
+<button class="calc-button operator" onclick="addValue('+')">+</button>
+<button class="calc-button operator" onclick="addValue('-')">-</button>
+
+<br>
+
+<button class="calc-button operator" onclick="addValue('*')">×</button>
+<button class="calc-button operator" onclick="addValue('/')">÷</button>
+
+<br>
+
+<button class="calc-button equal" onclick="calculate()">=</button>
+
+<button class="calc-button back" onclick="backspace()">
+⌫
+</button>
+
+<br>
+
+<button class="calc-button decimal" onclick="addValue('.')">
+.
+</button>
+
+<button class="calc-button clear" onclick="clearDisplay()">
+C
+</button>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="section">
+
+<h2 style="color:yellow;">
+My Skills
+</h2>
+
+<div class="skills-list">
+
+💻 HTML<br>
+🎨 CSS<br>
+⚽ Football<br>
+🚀 Learning JavaScript
+
+</div>
+
+</section>
+
+
+<!-- GOALS -->
+
+<section id="goals" class="section">
+
+<h2 style="color:lime;">
+My Goals 🎯
+</h2>
+
+<ul class="goals-list">
+
 <li>Become a Web Developer 💻</li>
 <li>Learn JavaScript 🚀</li>
 <li>Create My Own Games 🎮</li>
 <li>Become a Full Stack Developer 🌍</li>
+
 </ul>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<h2 style="color:orange;">
+Contact Me
+</h2>
+
+<p>
+📷 Instagram:
+<a class="instagram"
+href="https://instagram.com/_sanskar_098"
+target="_blank">
+_sanskar_098
+</a>
+</p>
+
+<p>
+Welcome to my football and coding website ⚽💻
+</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
 <p style="color:gray;">
 © 2026 Official Sanskar | All Rights Reserved
-<br>
-All Rights Reserved
 </p>
-<p style="color:pink;
-margin-top:30px;
-font-size:30px;
-text-shadow:0px 0px 10px cyan;">
+
+<p class="made">
 Made by Sanskar 👨‍💻
 </p>
-</div>
-  <script>
+
+</footer>
+
+
+<script>
 
 function addValue(value){
-document.getElementById("display").value += value;
+
+    document.getElementById("display").value += value;
+
 }
+
 function calculate(){
-document.getElementById("display").value =
-eval(document.getElementById("display").value);
+
+    let display = document.getElementById("display");
+
+    try{
+
+        display.value = eval(display.value);
+
+    }catch{
+
+        display.value = "Error";
+
+    }
+
 }
 
 function clearDisplay(){
-document.getElementById("display").value = "";
-    }
-  </script>
+
+    document.getElementById("display").value = "";
+
+}
+
+function backspace(){
+
+    let display = document.getElementById("display");
+
+    display.value = display.value.slice(0,-1);
+
+}
+
+</script>
+
 </body>
 </html>
