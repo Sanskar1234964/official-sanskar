@@ -410,6 +410,8 @@ Building my future, one line of code at a time. 💻✨
 </section>
 
 
+
+
 <!-- PROJECTS -->
 
 <section id="projects" class="section">
@@ -424,10 +426,24 @@ My Projects 🚀
 🧮 Calculator<br>
 🎮 Games (Coming Soon)
 </p>
-
 </section>
+  <section id="clock" class="section">
 
+<h2 style="color:cyan;">
+🕐 Live Clock
+</h2>
 
+<div id="clockDisplay"
+style="
+font-size:40px;
+font-weight:bold;
+color:cyan;
+text-shadow:0 0 15px cyan;
+">
+00:00:00
+</div>
+
+  </section>
 <!-- CALCULATOR -->
 
 <section id="calculator" class="calculator">
@@ -464,8 +480,7 @@ My Projects 🚀
 <button class="calc-button operator" onclick="addValue('-')">-</button>
 
 <br>
-
-<button class="calc-button operator" onclick="addValue('*')">×</button>
+button class="calc-button operator" onclick="addValue('*')">×</button>
 <button class="calc-button operator" onclick="addValue('/')">÷</button>
 
 <br>
@@ -509,8 +524,6 @@ My Skills
 </div>
 
 </section>
-
-
 <!-- GOALS -->
 
 <section id="goals" class="section">
@@ -609,6 +622,34 @@ function backspace(){
 }
 
 </script>
+<script>
 
+function updateClock(){
+
+    let now = new Date();
+
+    let hours = now.getHours();
+    let minutes = String(now.getMinutes()).padStart(2, "0");
+    let seconds = String(now.getSeconds()).padStart(2, "0");
+
+    let period = hours >= 12 ? "PM" : "AM";
+
+    hours = hours % 12;
+
+    if(hours === 0){
+        hours = 12;
+    }
+
+    hours = String(hours).padStart(2, "0");
+
+    document.getElementById("clockDisplay").textContent =
+        hours + ":" + minutes + ":" + seconds + " " + period;
+}
+
+updateClock();
+
+setInterval(updateClock, 1000);
+
+</script>
 </body>
-</html>
+</html
