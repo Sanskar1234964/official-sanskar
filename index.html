@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -179,7 +179,6 @@ body{
 #display{
     width:100%;
     height:70px;
-    box-sizing:border-box;
     font-size:30px;
     text-align:right;
     background:black;
@@ -197,394 +196,10 @@ body{
     margin:5px;
     font-size:23px;
     border:none;
-    border-radius:18px;
-    background:#1e293b;
-    color:cyan;
-    box-shadow:0 0 12px cyan;
-    cursor:pointer;
-    transition:0.2s;
-}
+    border-radius:
+ <script>
 
-.calc-button:hover{
-    transform:scale(1.08);
-}
-
-.operator{
-    background:#2563eb;
-    color:white;
-}
-
-.equal{
-    width:140px;
-    background:lime;
-    color:black;
-    font-weight:bold;
-    box-shadow:0 0 15px lime;
-}
-
-.back{
-    background:#ff9800;
-    color:white;
-    box-shadow:0 0 15px #ff9800;
-}
-
-.decimal{
-    background:#7c3aed;
-    color:white;
-    box-shadow:0 0 15px #7c3aed;
-}
-
-.clear{
-    width:140px;
-    background:red;
-    color:white;
-    font-weight:bold;
-    box-shadow:0 0 15px red;
-}
-
-/* CONTACT */
-
-.instagram{
-    color:cyan;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.instagram:hover{
-    text-shadow:0 0 15px cyan;
-}
-
-/* FOOTER */
-
-footer{
-    margin-top:50px;
-    padding:30px 15px;
-    background:#111;
-    border-top:2px solid cyan;
-}
-
-.made{
-    color:pink;
-    font-size:28px;
-    text-shadow:0 0 10px cyan;
-}
-
-/* ANIMATION */
-
-@keyframes glow{
-
-0%{
-    text-shadow:0 0 10px red;
-}
-
-50%{
-    text-shadow:0 0 30px cyan;
-}
-
-100%{
-    text-shadow:0 0 10px red;
-}
-
-}
-
-/* MOBILE */
-
-@media(max-width:600px){
-
-    .hero{
-        padding:40px 15px;
-    }
-
-    .hero-title{
-        font-size:42px;
-    }
-
-    .hero-subtitle{
-        font-size:28px;
-    }
-
-    .hero-text{
-        font-size:20px;
-    }
-
-    .football{
-        font-size:40px;
-    }
-
-    .section h2{
-        font-size:30px;
-    }
-
-    .navbar a{
-        margin:4px;
-        padding:7px 8px;
-        font-size:14px;
-    }
-
-    .calc-button{
-        width:60px;
-        height:60px;
-        margin:4px;
-    }
-
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- NAVBAR -->
-
-<nav class="navbar">
-
-<a href="#home">🏠 Home</a>
-<a href="#about">👨 About</a>
-<a href="#projects">🚀 Projects</a>
-<a href="#clock">🕐 Clock</a>
-<a href="#calculator">🧮 Calculator</a>
-<a href="#skills">💻 Skills</a>
-<a href="#goals">🎯 Goals</a>
-<a href="#contact">📞 Contact</a>
-
-</nav>
-
-
-<!-- HERO -->
-
-<section id="home" class="hero">
-
-<img src="logo.png" alt="Official Sanskar Logo" class="logo">
-
-<h1 class="hero-title">
-🌐 Official Sanskar
-</h1>
-
-<h2 class="hero-subtitle">
-Web Developer • Creator • Learner 🚀
-</h2>
-
-<p class="hero-text">
-💡 Dream Big • Code Daily • Never Give Up
-</p>
-
-<h2 class="football">
-⚽ Football Lover ⚽
-</h2>
-
-<button class="main-button"
-onclick="alert('Welcome Sanskar 🔥')">
-Explore My Website 🚀
-</button>
-
-<p class="hero-text">
-💡 Dream Big • Code Daily • Never Give Up 🚀
-</p>
-
-<p style="font-size:25px;">
-I Love Coding 🔥
-</p>
-
-<p style="color:lime;font-style:italic;">
-Building my future, one line of code at a time. 💻✨
-</p>
-
-</section>
-
-
-<!-- ABOUT -->
-
-<section id="about" class="section">
-
-<h2 style="color:cyan;">
-👨 About Me
-</h2>
-
-<p>
-👋 Hi, I'm <b>Sanskar</b>.<br>
-📚 I am a Class 9 Student.<br>
-💻 I Love Coding.<br>
-⚽ I Love Football.<br>
-🌐 I am Learning HTML & CSS.
-</p>
-
-</section>
-
-
-
-
-<!-- PROJECTS -->
-
-<section id="projects" class="section">
-
-<h2 style="color:orange;">
-My Projects 🚀
-</h2>
-
-<p>
-🌐 Official Sanskar Website<br>
-🕒 Live Clock (Coming Soon)<br>
-🧮 Calculator<br>
-🎮 Games (Coming Soon)
-</p>
-</section>
-  <section id="clock" class="section">
-
-<h2 style="color:cyan;">
-🕐 Live Clock
-</h2>
-
-<div id="clockDisplay"
-style="
-font-size:40px;
-font-weight:bold;
-color:cyan;
-text-shadow:0 0 15px cyan;
-">
-00:00:00
-</div>
-
-  </section>
-<!-- CALCULATOR -->
-
-<section id="calculator" class="calculator">
-
-<h2 style="color:cyan;">
-🧮 My Calculator
-</h2>
-
-<input id="display" type="text" readonly>
-
-
-<div>
-
-<button class="calc-button" onclick="addValue('7')">7</button>
-<button class="calc-button" onclick="addValue('8')">8</button>
-<button class="calc-button" onclick="addValue('9')">9</button>
-
-<br>
-
-<button class="calc-button" onclick="addValue('4')">4</button>
-<button class="calc-button" onclick="addValue('5')">5</button>
-<button class="calc-button" onclick="addValue('6')">6</button>
-
-<br>
-
-<button class="calc-button" onclick="addValue('1')">1</button>
-<button class="calc-button" onclick="addValue('2')">2</button>
-<button class="calc-button" onclick="addValue('3')">3</button>
-
-<br>
-
-<button class="calc-button" onclick="addValue('0')">0</button>
-<button class="calc-button operator" onclick="addValue('+')">+</button>
-<button class="calc-button operator" onclick="addValue('-')">-</button>
-
-<br>
-button class="calc-button operator" onclick="addValue('*')">×</button>
-<button class="calc-button operator" onclick="addValue('/')">÷</button>
-
-<br>
-
-<button class="calc-button equal" onclick="calculate()">=</button>
-
-<button class="calc-button back" onclick="backspace()">
-⌫
-</button>
-
-<br>
-
-<button class="calc-button decimal" onclick="addValue('.')">
-.
-</button>
-
-<button class="calc-button clear" onclick="clearDisplay()">
-C
-</button>
-
-</div>
-
-</section>
-
-
-<!-- SKILLS -->
-
-<section id="skills" class="section">
-
-<h2 style="color:yellow;">
-My Skills
-</h2>
-
-<div class="skills-list">
-
-💻 HTML<br>
-🎨 CSS<br>
-⚽ Football<br>
-🚀 Learning JavaScript
-
-</div>
-
-</section>
-<!-- GOALS -->
-
-<section id="goals" class="section">
-
-<h2 style="color:lime;">
-My Goals 🎯
-</h2>
-
-<ul class="goals-list">
-
-<li>Become a Web Developer 💻</li>
-<li>Learn JavaScript 🚀</li>
-<li>Create My Own Games 🎮</li>
-<li>Become a Full Stack Developer 🌍</li>
-
-</ul>
-
-</section>
-
-
-<!-- CONTACT -->
-
-<section id="contact" class="section">
-
-<h2 style="color:orange;">
-Contact Me
-</h2>
-
-<p>
-📷 Instagram:
-<a class="instagram"
-href="https://instagram.com/_sanskar_098"
-target="_blank">
-_sanskar_098
-</a>
-</p>
-
-<p>
-Welcome to my football and coding website ⚽💻
-</p>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-
-<p style="color:gray;">
-© 2026 Official Sanskar | All Rights Reserved
-</p>
-
-<p class="made">
-Made by Sanskar 👨‍💻
-</p>
-
-</footer>
-
-
-<script>
+/* CALCULATOR */
 
 function addValue(value){
 
@@ -597,13 +212,10 @@ function calculate(){
     let display = document.getElementById("display");
 
     try{
-
         display.value = eval(display.value);
-
-    }catch{
-
+    }
+    catch{
         display.value = "Error";
-
     }
 
 }
@@ -618,12 +230,12 @@ function backspace(){
 
     let display = document.getElementById("display");
 
-    display.value = display.value.slice(0,-1);
+    display.value = display.value.slice(0, -1);
 
 }
 
-</script>
-<script>
+
+/* LIVE CLOCK */
 
 function updateClock(){
 
@@ -645,12 +257,98 @@ function updateClock(){
 
     document.getElementById("clockDisplay").textContent =
         hours + ":" + minutes + ":" + seconds + " " + period;
+
 }
 
 updateClock();
 
 setInterval(updateClock, 1000);
 
+
+/* WEATHER APP */
+
+async function getWeather(){
+
+    let city = document.getElementById("cityInput").value;
+
+    if(city === ""){
+        document.getElementById("weatherResult").textContent =
+            "Please enter a city name!";
+        return;
+    }
+
+    document.getElementById("weatherResult").textContent =
+        "Searching...";
+
+    try{
+
+        let locationResponse = await fetch(
+            "https://geocoding-api.open-meteo.com/v1/search?name=" +
+            encodeURIComponent(city) +
+            "&count=1"
+        );
+
+        let locationData = await locationResponse.json();
+
+        if(!locationData.results || locationData.results.length === 0){
+            document.getElementById("weatherResult").textContent =
+                "City not found!";
+            return;
+        }
+
+        let latitude = locationData.results[0].latitude;
+        let longitude = locationData.results[0].longitude;
+
+        let weatherResponse = await fetch(
+            "https://api.open-meteo.com/v1/forecast?latitude=" +
+            latitude +
+            "&longitude=" +
+            longitude +
+            "&current=temperature_2m,relative_humidity_2m,weather_code"
+        );
+
+        let weatherData = await weatherResponse.json();
+
+        let weatherCode = weatherData.current.weather_code;
+
+        let condition = "";
+
+        if(weatherCode === 0){
+            condition = "☀️ Clear Sky";
+        }
+        else if(weatherCode <= 3){
+            condition = "☁️ Cloudy";
+        }
+        else if(weatherCode <= 67){
+            condition = "🌧️ Rainy";
+        }
+        else{
+            condition = "🌦️ Other Weather";
+        }
+
+        document.getElementById("weatherResult").innerHTML =
+            "🌡️ Temperature: " +
+            weatherData.current.temperature_2m +
+            " °C<br>" +
+
+            "💧 Humidity: " +
+            weatherData.current.relative_humidity_2m +
+            "%<br>" +
+
+            "🌤️ Weather: " +
+            condition;
+
+    }
+    catch(error){
+
+        document.getElementById("weatherResult").textContent =
+            "Something went wrong!";
+
+    }
+
+}
+
 </script>
+
 </body>
 </html>
